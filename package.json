@@ -51,7 +51,7 @@
 		"@vitest/coverage-istanbul": "4.1.10",
 		"@vitest/coverage-v8": "4.1.10",
 		"chromatic": "18.0.1",
-		"cssnano": "8.0.2",
+		"cssnano": "10.3.0",
 		"lefthook": "2.1.10",
 		"oxfmt": "0.53.0",
 		"oxlint": "1.73.0",

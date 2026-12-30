@@ -9,6 +9,6 @@ export default {
 		responsivePlugin(),
 		eachPlugin(),
 		nestedPlugin(),
-		cssNano({ preset: ["default", { calc: false }] }),
+		cssNano({ disable: ["calc"] }),
 	],
 };

@@ -97,7 +97,7 @@
 		"@reshaped/utilities": "workspace:*",
 		"chalk": "4.1.2",
 		"commander": "14.0.3",
-		"cssnano": "8.0.2",
+		"cssnano": "10.3.0",
 		"csstype": "3.2.3",
 		"postcss-custom-media": "12.0.1"
 	},

@@ -11,7 +11,7 @@ export const config = {
 			files: [defaultThemeMediaCSSPath],
 		},
 		"postcss-custom-media": {},
-		cssnano: { preset: ["default", { calc: false }] },
+		cssnano: { disable: ["calc"] },
 	},
 };
 
@@ -24,7 +24,7 @@ export const getConfig = (options: { themeMediaCSSPath: string }) => {
 				files: [themeMediaCSSPath],
 			},
 			"postcss-custom-media": {},
-			cssnano: { preset: ["default", { calc: false }] },
+			cssnano: { disable: ["calc"] },
 		},
 	};
 };
